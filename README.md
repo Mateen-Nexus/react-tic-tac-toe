@@ -1,20 +1,20 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# 🎮 Interactive Tic-Tac-Toe App with Procedural Audio
 
-# Run and deploy your AI Studio app
+A modern, highly responsive, and premium Tic-Tac-Toe web application built from scratch to upgrade the classic gaming experience.
 
-This contains everything you need to run your app locally.
+## ⚡ Key Features
+* 👥 **Local 2-Player Mode** – Play seamlessly with a friend on the same screen.
+* 🤖 **Smart AI Opponent** – Play against a computer engine featuring multiple difficulty levels.
+* 🎵 **Procedural Synth Audio** – Dynamic, low-latency sound effects powered by the Web Audio API.
+* 🎨 **Visual Presets** – Beautifully crafted UI themes including Dark and Light modes.
+* 📊 **Match Analytics** – Real-time score tracking and active in-game logs.
 
-View your app in AI Studio: https://ai.studio/apps/23580540-abf4-4709-8fa8-e0bd7dd0fa50
+## 🛠️ Tech Stack
+* **Frontend:** React, TypeScript
+* **Styling:** Tailwind CSS
+* **Audio Engine:** Web Audio API
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🚀 How to Run Locally
+1. Clone the repository
+2. Run `npm install` to install dependencies
+3. Start the development server using `npm run dev`
